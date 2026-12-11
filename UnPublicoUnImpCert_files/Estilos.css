@@ -1,0 +1,348 @@
+body, html {
+    height: 100%; 
+}
+body {
+	color: #000000;
+	background-color: #ffffff;
+	margin: 0px;
+	font-family: tahoma;
+	font-weight: normal;
+	font-size: 10px;
+}
+select, textarea, input {
+  font-family: tahoma;
+	font-size: 10px;
+	color: #000000;
+}
+.marco {
+  border: 1px solid #004e9b;
+}
+.t14 {
+  font-size: 12px;
+	color: #f0f8ff;
+	background-color: #004e9b;
+	font-weight: bolder;
+	text-align: center;
+}
+.L {
+  text-align: left;
+}
+.R {
+  text-align: right;
+}
+.C {
+  text-align: center;
+}
+.s9 {
+	font-size: 9px;
+	color: #004e9b;
+	text-align: center;
+}
+.oea {
+	color: #f15c22;
+	text-align: right;
+        background: #E0EFFE
+}
+.oea_lista {
+	color: #f15c22;
+	text-align: center;
+}
+.err {
+	font-size: 10px;
+	color: #FF3333;
+	text-align: center;
+}
+.tr1 {
+  background: #E0EFFE;
+}
+
+/* para usuarios */
+#a th {
+  font-family: tahoma;
+	text-align: right;
+	font-size: 10px;
+  font-weight: normal;
+}
+#a td {
+  font-size: 10px;
+  color: #004e9b;
+}
+
+#b input {
+	background: #f5f9fd; 
+  border-bottom: #345487 2px solid; 
+  border-left: #afc4d5 1px solid; 
+  border-right: #345487 2px solid; 
+  border-top: #afc4d5 1px solid;
+  color: #000066; 
+  font-size: 11px;
+  width: 200px;
+  text-align: center;
+  font-weight: normal;
+}
+
+#c th {
+  font-size: 11px;
+	color: #f0f8ff;
+	background-color: #004e9b;
+	font-weight: bolder;
+	text-align: center;
+}
+#c td {
+  font-size: 9px;
+  color: #004e9b;
+}
+
+
+/************* Estilo 2012 *************/
+
+label{color:#FF0000;
+  font-weight: normal;
+  font-size: 11px;  
+  font-style:italic}
+
+#tabla-a tr.filaC
+{
+  text-decoration: line-through;
+}
+
+#tabla-a caption {
+	font-size: 90%;
+	font-weight: bold;
+	margin: 3px;
+}
+
+#tabla-a thead th {
+	text-align:center;
+	background: #001837; 
+	color: #FFF;
+	font-size: 80%;
+}
+#tabla-a thead td {
+	text-align:center;
+	font-size: 80%;
+	background: #F7F7F7;
+}
+
+#tabla-a tbody th {
+	text-align:right;
+	font-size: 70%;
+	padding: 4px;	
+	font-weight: normal;		
+}
+
+#tabla-a tbody td {
+	text-align:left;	
+	font-size: 70%;
+	padding: 4px;	
+}
+
+#tabla-a tbody tr.odd { background: #FFF; }
+
+#tabla-a a:link {
+	color: #000;
+
+  font-weight: bold;
+}
+
+#tabla-a a:visited {
+	color: #000;
+	/*text-decoration: none;*/
+  font-weight: bold;  
+}
+
+#tabla-a a:hover {
+	color: #999;
+	/*text-decoration: none;*/
+}
+
+#tabla-a tfoot th, tfoot td {
+  text-align:center;
+	font-size: 70%;
+	font-weight: normal;
+}
+
+
+
+#tabla-b thead th {
+	text-align:center;
+	background: #001837;
+	color: #FFF;
+	font-size: 70%;
+}
+#tabla-b thead td {
+	text-align:center;
+	font-size: 70%;
+	background: #F7F7F7;
+}
+
+#tabla-b tbody th {
+	text-align:right;
+	font-size: 70%;
+	padding: 4px;	
+	font-weight: normal;
+        border:#FFF 1px solid;
+}
+
+#tabla-b tbody td {
+	text-align:left;	
+	font-size: 70%;
+	padding: 4px;
+        border:#FFF 1px solid;
+}
+
+#tabla-b tbody tr { background: #F7F7F7; }
+
+#tabla-b tbody tr.odd { background: #FFF; }
+
+
+#navlist
+{
+padding: 0 1px 1px;
+margin: 1px 0 0 30px;
+font: "Calibri", Arial, sans-serif;
+background: #001837;
+width: 12em;
+}
+
+#navlist li {
+    list-style: none;
+    margin: 0;
+    border-top: 1px solid #FFFFFF;
+    font-size:12px;
+}
+
+#navlist li a {
+  background-color: #001837;
+  display: block;
+  padding: 4px 10px;
+  text-decoration: none;
+}
+#navlist li a:link { 
+  color: #000000;
+  font-weight: bold;
+  background-color: #F7F7F7;    
+}
+#navlist li a:visited { 
+  color: #000000;
+  font-weight: bold;
+  background: #F7F7F7; 
+  }
+
+#navlist li a:hover
+{
+  border-color: #F7F7F7;
+  color: #001837;
+  background: #eee;
+}
+#navlist strong {
+    color: #fff;
+    display: block;
+    padding: 4px 10px;
+}
+.sf_inactive{
+	border:2px #CCEEFF solid;
+	background:#CCEEFF;
+	color:#CCEEFF;
+}
+/* on focus (when field is clicked on)  */
+.sf_active{
+	border:2px #000000 solid;
+	background:#F7F7F7;
+	color:#CCEEFF;
+}
+/* with text (when field is inactive but contains user's input)  */
+.sf_text{
+	border:2px #000000 solid;
+	background:#CCEEFF;
+	color:#CCEEFF;
+}
+
+/* suggestions box */
+/* js code generates unordered list */
+.sf_suggestion{
+	position:relative;
+}
+.sf_suggestion ul{
+	position:absolute;
+	margin:0;
+	padding:0;
+	background:#FFFFFF;
+	top:0;
+	left:0;
+}
+.sf_suggestion li{
+	margin:0;
+	padding:0;
+	list-style:none;
+}
+.sf_suggestion li a{
+	display:block;
+	text-indent:5px;
+	color:#CCEEFF;
+}
+.sf_suggestion li.selected a{
+	background:#CCEEFF;
+}
+.no-certifica {
+    display: none;
+}
+.no .certifica {
+    display: none;
+}
+.no .no-certifica {
+    display: inline;
+}
+.no td.no-certifica {
+    display: table-cell;
+}
+a img {
+    vertical-align: middle;
+}
+.alert {
+    border: 1px solid transparent;
+    border-radius: 4px;
+    font-size: 13px;
+    margin: 10px;
+    padding: 10px;
+    text-align: left;
+}
+.alert-danger {
+    background-color: #e6344a; 
+    color: white;
+}
+.alert-success {
+    background-color: #04A875; 
+    color: white;
+}
+.alert-container {
+    background-color: white;
+    border-radius: 3px;
+    color: crimson;
+    margin-top: 10px;
+    padding: 5px;
+}
+.incautado {display: none;}
+.table-striped {
+    border-collapse: collapse;
+    width: 100%;
+}
+.table-striped tbody tr:nth-child(2n) {
+    background-color: #e2e2e2;
+}
+.table-striped tbody td {
+    padding: 5px 6px !important;
+}
+.table-striped td label {
+    color: #333;
+    cursor: pointer;
+    display: block;
+    overflow: hidden;
+}
+.table-striped td label input {
+    float: left;
+    margin: 2px 5px 3px 0;
+}
+.text-right {
+    text-align: right !important;
+}
